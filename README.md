@@ -3,7 +3,7 @@
 # ARPIT KUMAR PARHI
 ### MISSION CONTROL · SOFTWARE ENGINEERING
 
-<img src="assets/solar-system.svg" alt="Animated solar system: Arpit at the center, with orbiting Java, Web, Python, and Design planets and project moons" width="100%">
+<img src="assets/arpit.jpg" alt="Arpit Kumar Parhi" width="360">
 
 </div>
 
