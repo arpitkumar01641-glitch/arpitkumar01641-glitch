@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="arpit.jpg" alt="Arpit Kumar Parhi" width="100%">
 
 
