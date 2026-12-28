@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="Arpit Kumar Parhi" width="100%">
+<img src="banner.jpg" alt="Arpit Kumar Parhi" width="100%">
 
 # ARPIT KUMAR PARHI
 ### MISSION CONTROL · SOFTWARE ENGINEERING
